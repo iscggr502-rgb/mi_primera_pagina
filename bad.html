@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Bad Bunny</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #faf7ff;
+        }
+
+        /* ANIMACIÓN DEL TÍTULO */
+        h1 {
+            color: #6a0dad;
+            animation: latido 2s infinite;
+        }
+
+        @keyframes latido {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); color: #8a2be2; }
+            100% { transform: scale(1); }
+        }
+
+        /* MARQUESINA */
+        .marquesina {
+            width: 100%;
+            overflow: hidden;
+            background: #f0e6ff;
+            border: 1px solid #ccc;
+            margin-bottom: 20px;
+        }
+
+        .marquesina p {
+            display: inline-block;
+            white-space: nowrap;
+            padding-left: 100%;
+            animation: mover 10s linear infinite;
+        }
+
+        @keyframes mover {
+            from { transform: translateX(0%); }
+            to { transform: translateX(-100%); }
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        td, th {
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        /* EFECTO MEJORADO EN IMÁGENES */
+        img {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            transition: transform 0.4s, box-shadow 0.4s, filter 0.4s;
+        }
+
+        img:hover {
+            transform: scale(1.2) rotate(2deg);
+            box-shadow: 0 0 20px purple;
+            filter: brightness(1.2);
+        }
+
+        .resumen {
+            margin: 20px auto;
+            width: 60%;
+            text-align: left;
+        }
+
+        /* BOTÓN MEJORADO */
+        .btn-inicio {
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: linear-gradient(45deg, purple, #8a2be2);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-inicio:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px #8a2be2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Bad Bunny</h1>
+
+    <div class="marquesina">
+        <p>Bienvenido a la página de canciones de Bad Bunny 🎵</p>
+    </div>
+
+    <h2>Canciones</h2>
+
+    <table>
+        <tr>
+            <th>Canción</th>
+            <th>Imagen</th>
+        </tr>
+        <tr>
+            <td><a href="#cancion1">Tití Me Preguntó</a></td>
+            <td><img src="https://via.placeholder.com/120"></td>
+        </tr>
+        <tr>
+            <td><a href="#cancion2">Callaíta</a></td>
+            <td><img src="https://via.placeholder.com/120"></td>
+        </tr>
+        <tr>
+            <td><a href="#cancion3">Dakiti</a></td>
+            <td><img src="https://via.placeholder.com/120"></td>
+        </tr>
+        <tr>
+            <td><a href="#cancion4">Yo Perreo Sola</a></td>
+            <td><img src="https://via.placeholder.com/120"></td>
+        </tr>
+        <tr>
+            <td><a href="#cancion5">Me Porto Bonito</a></td>
+            <td><img src="https://via.placeholder.com/120"></td>
+        </tr>
+    </table>
+
+    <div class="resumen">
+        <h3 id="cancion1">Tití Me Preguntó</h3>
+        <p>Año: 2022 | Álbum: Un Verano Sin Ti.</p>
+
+        <h3 id="cancion2">Callaíta</h3>
+        <p>Año: 2019 | Álbum: Oasis.</p>
+
+        <h3 id="cancion3">Dakiti</h3>
+        <p>Año: 2020 | Álbum: El Último Tour del Mundo.</p>
+
+        <h3 id="cancion4">Yo Perreo Sola</h3>
+        <p>Año: 2020 | Álbum: YHLQMDLG.</p>
+
+        <h3 id="cancion5">Me Porto Bonito</h3>
+        <p>Año: 2022 | Álbum: Un Verano Sin Ti.</p>
+    </div>
+
+    <a href="index.html">
+        <button class="btn-inicio">🏠 Volver al Inicio</button>
+    </a>
+
+</body>
+</html>

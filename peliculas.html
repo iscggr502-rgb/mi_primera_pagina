@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Peliculas</title>
+
+    <style>
+        body {
+            background-color: pink;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* ANIMACIÓN DEL TÍTULO */
+        h1 {
+            color: purple;
+            animation: moverTitulo 3s infinite alternate;
+        }
+
+        @keyframes moverTitulo {
+            0% { transform: translateX(-20px); }
+            50% { transform: translateX(20px); color: #ff1493; }
+            100% { transform: translateX(-20px); }
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        /* EFECTO EN IMÁGENES */
+        img {
+            width: 200px;
+            height: 200px;
+            border-radius: 10px;
+            transition: transform 0.4s, box-shadow 0.4s, filter 0.4s;
+        }
+
+        img:hover {
+            transform: scale(1.15);
+            box-shadow: 0 0 20px purple;
+            filter: brightness(1.2);
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+
+        section {
+            width: 70%;
+            margin: auto;
+            text-align: left;
+        }
+
+        /* BOTÓN DE INICIO */
+        .btn-inicio {
+            margin: 30px;
+            padding: 12px 25px;
+            background: linear-gradient(45deg, purple, deeppink);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-inicio:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TÍTULO ANIMADO -->
+    <h1>🍿🎬 Mis Películas Favoritas 🎬🍿</h1>
+
+    <table border="1">
+        <tr>
+            <td><b><a href="#antes">Yo antes de ti</a></b></td>
+            <td><a href="#hachi">Siempre a tu lado: Hachiko</a></td>
+            <td><a href="#sing">Sing</a></td>
+            <td><a href="#fast">Rápidos y furiosos 10</a></td>
+            <td><a href="#megan">Megan 2</a></td>
+        </tr> 
+        <tr>
+            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuow2vcpp61gE_irJK0vMTfNHCuH9lf3jjPg&s"></td> 
+            <td><img src="https://lamenteesmaravillosa.com/wp-content/uploads/2014/02/Hachiko.jpg"></td> 
+            <td><img src="https://play-lh.googleusercontent.com/4bW-B4vqtJtLzn_pvfZeVWYrmoWeMPDBgaW8kLKt3x1qbjEX9mBHR4zfdQelkrvHGZ2H=w240-h480-rw"></td> 
+            <td><img src="https://e00-mx-marca.uecdn.es/mx/assets/multimedia/imagenes/2023/05/13/16839967632460.jpg"></td> 
+            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQPOkLnlp6bsqV3vcgVS4ZtlG09K9Cm__nLw&s"></td> 
+        </tr>
+    </table>
+
+    <h2>Resumen</h2>
+
+    <section id="playa">
+        <h3>La playa</h3>
+        <pre> “La playa” de La Oreja de Van Gogh es una de las canciones más emblemáticas del pop español de los 2000, incluida en su álbum El viaje de Copperpot.
+
+Es un tema profundamente nostálgico que habla de un amor del pasado ligado a un lugar especial: una playa donde ocurrió un encuentro significativo. A través de su letra, la canción transmite el deseo de revivir ese momento y la melancolía de no poder hacerlo, mostrando cómo los recuerdos pueden permanecer intactos con el paso del tiempo.
+
+Musicalmente, combina una melodía suave y emotiva con una interpretación muy sentimental, lo que refuerza su carácter romántico. Además, su famoso verso “te voy a escribir la canción más bonita del mundo” la convirtió en un clásico muy recordado dentro de la música en español.
+
+En resumen, es una canción sobre el amor, la memoria y la idealización del pasado, que logra conectar fácilmente con quienes han vivido una historia que nunca pudieron olvidar.</pre>
+    </section>
+
+    <section id="siglo">
+        <h3>Un siglo sin ti</h3>
+        <pre>“Un siglo sin ti” es una balada romántica que habla del arrepentimiento y la necesidad de recuperar a un amor perdido. El cantante reconoce sus errores en la relación y expresa cuánto le duele la ausencia de esa persona.
+
+A lo largo de la canción, el protagonista pide perdón sinceramente y asegura que ha cambiado, suplicando una segunda oportunidad. La idea central es que la vida sin esa persona se siente extremadamente larga y vacía, como si un solo día fuera “un siglo” sin ella.
+
+💔 Tema principal
+
+El tema gira en torno a:
+
+El arrepentimiento por errores pasados
+El dolor de la separación
+La esperanza de reconciliación
+El amor profundo que aún permanece
+ </pre>
+    </section>
+
+    <section id="bien">
+        <h3>Me hace tanto bien</h3>
+        <pre> “Me hace tanto bien” de Yuridia es una canción romántica que habla sobre encontrar un amor que sana heridas del pasado. La letra expresa gratitud y felicidad por esa persona que devuelve la ilusión, elimina los miedos y hace que la vida vuelva a tener sentido.
+
+Año de lanzamiento: 2022
+Álbum: forma parte del proyecto Me Hace Tanto Bien - Single y también del álbum Pa' Luego Es Tarde
+
+En pocas palabras, es una canción sobre cómo el amor puede reconstruir a alguien emocionalmente y traerle paz y felicidad.
+</pre>
+    </section>
+
+    <section id="chayanne">
+        <h3>Lo dejaría todo</h3>
+        <pre> “Lo dejaría todo” de Chayanne es una balada romántica que expresa un amor intenso y desesperado. La canción habla de alguien que está dispuesto a renunciar a todo —su vida, creencias y pasado— con tal de no perder a la persona que ama, mostrando dolor, entrega total y miedo a la separación.
+
+Año de lanzamiento: 1998
+Álbum: Atado a Tu Amor
+
+En pocas palabras, es una canción sobre el sacrificio absoluto por amor y el sufrimiento ante una posible ruptura.
+</pre>
+    </section>
+
+    <section id="regalo">
+        <h3>Regalo de Dios</h3>
+        <pre> “Regalo de Dios” de Julión Álvarez es una canción romántica que expresa un amor profundo y agradecido. La letra habla de encontrar a una persona especial que llega de manera inesperada, considerada como una bendición, y a la que el protagonista promete cuidar, proteger y hacer feliz en todo momento.
+
+	Año de lanzamiento: 2023 (como parte del álbum)
+	Álbum: Presente
+
+	En pocas palabras, es una canción sobre ver a la pareja como un “regalo de Dios” y comprometerse a amarla y acompañarla siempre.</pre>
+    </section>
+
+    <!-- BOTÓN DE INICIO -->
+    <a href="index.html">
+        <button class="btn-inicio">🏠 Volver al inicio</button>
+    </a>
+
+</body>
+</html>
